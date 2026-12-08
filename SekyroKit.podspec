@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name         = 'SekyroKit'
-  s.version      = '0.1.1'
+  s.version      = '0.1.2'
   s.summary      = 'Sekyro AI identity verification (eKYC) SDK for iOS.'
   s.homepage     = 'https://sekyro.ai'
   s.license      = { :type => 'Commercial', :text => <<~LICENSE
@@ -38,7 +38,7 @@ Pod::Spec.new do |s|
   s.author       = { 'Ibtikar Technologies, Inc.' => 'sdk@sekyro.ai' }
   s.platform     = :ios, '15.0'
   s.swift_versions = ['5.9']
-  s.source       = { :http => 'https://assets.sekyro.ai/sdk/ios/0.1.1/SekyroKit.xcframework.zip', :sha256 => '96bf44b4c8aeded069ff7d92815b1c18c8a822883d3578c284ad35c65e1ab789' }
+  s.source       = { :http => 'https://assets.sekyro.ai/sdk/ios/0.1.2/SekyroKit.xcframework.zip', :sha256 => '34c4b1e2c89839749231fd3052b2d81a988a87f1e37044aba5f4e81631c409a9' }
   s.vendored_frameworks = 'SekyroKit.xcframework'
   s.frameworks   = 'AVFoundation', 'Vision', 'DeviceCheck', 'Network', 'CoreImage', 'Accelerate'
   s.weak_frameworks = 'CoreNFC'
