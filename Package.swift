@@ -1,10 +1,10 @@
 // swift-tools-version:5.9
-// Sekyro AI iOS SDK 0.1.2 — binary distribution (no source). https://sekyro.ai
+// Sekyro AI iOS SDK 0.2.0-rc.1 — binary distribution (no source). https://sekyro.ai
 import PackageDescription
 
 let package = Package(
     name: "SekyroKit",
     platforms: [.iOS(.v15)],
     products: [.library(name: "SekyroKit", targets: ["SekyroKit"])],
-    targets: [.binaryTarget(name: "SekyroKit", url: "https://assets.sekyro.ai/sdk/ios/0.1.2/SekyroKit.xcframework.zip", checksum: "34c4b1e2c89839749231fd3052b2d81a988a87f1e37044aba5f4e81631c409a9")]
+    targets: [.binaryTarget(name: "SekyroKit", url: "https://assets.sekyro.ai/sdk/ios/0.2.0-rc.1/SekyroKit.xcframework.zip", checksum: "918ea10020e069423960d219250be002cd086446b83e57cffea453e2abbcbc94")]
 )
